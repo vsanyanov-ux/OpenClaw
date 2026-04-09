@@ -1,0 +1,8 @@
+# OpenClaw Gitignore
+node_modules/
+openclaw.json
+workspace/
+.env
+*.log
+.DS_Store
+Thumbs.db
